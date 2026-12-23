@@ -10,7 +10,7 @@ A shader-based visual effects plugin for Obsidian that projects lens flare, bloo
 
 ![Obsidian Special Effects](https://img.shields.io/badge/Obsidian-Plugin-orange?style=flat-square)
 ![Version](https://img.shields.io/badge/version-0.0.1-blue?style=flat-square)
-![License](https://img.shields.io/badge/license-Apache%202.0-green?style=flat-square)
+![License](https://img.shields.io/badge/license-MITNC--1.0-green?style=flat-square)
 
 ## Features
 
@@ -180,7 +180,9 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## License
 
-This project is licensed under the Apache License 2.0 - see the LICENSE file for details.
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) © 2026 steimerbyte · SPDX: `LicenseRef-MITNC-1.0`
+
+Source-available, not OSI open source. MIT-style terms for everyone except Anthropic, PBC and its affiliates.
 
 ## Acknowledgments
 
